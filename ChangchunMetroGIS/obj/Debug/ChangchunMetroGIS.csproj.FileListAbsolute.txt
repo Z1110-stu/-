@@ -1,0 +1,10 @@
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\bin\Debug\ChangchunMetroGIS.exe.config
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\bin\Debug\ChangchunMetroGIS.exe
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\bin\Debug\ChangchunMetroGIS.pdb
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.csproj.AssemblyReference.cache
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.csproj.CoreCompileInputs.cache
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.exe
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.pdb
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.exe.config
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.Forms.MainForm.resources
+E:\文档\大学学习\数据库原理\Final Test\ChangchunMetroGIS\ChangchunMetroGIS\obj\Debug\ChangchunMetroGIS.csproj.GenerateResource.cache

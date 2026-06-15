@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|e:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\final test\\changchunmetrogis\\changchunmetrogis\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\forms\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\forms\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\forms\\firstrunconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\forms\\firstrunconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\forms\\stationeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\forms\\stationeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\controls\\metromapcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\controls\\metromapcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\changchunmetrogis\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8C9A82A6-00B1-4C8C-91D2-8F7A5A60F2A0}|ChangchunMetroGIS\\ChangchunMetroGIS.csproj|solutionrelative:changchunmetrogis\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StationEditForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\StationEditForm.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Forms\\StationEditForm.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\StationEditForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Forms\\StationEditForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:46:42.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserManagementForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\UserManagementForm.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Forms\\UserManagementForm.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\UserManagementForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Forms\\UserManagementForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:46:40.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Forms\\MainForm.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\MainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Forms\\MainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:46:40.083Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Forms\\LoginForm.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\LoginForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Forms\\LoginForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:46:38.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstRunConfigForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\FirstRunConfigForm.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Forms\\FirstRunConfigForm.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Forms\\FirstRunConfigForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Forms\\FirstRunConfigForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:46:36.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MetroMapControl.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Controls\\MetroMapControl.cs",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\Controls\\MetroMapControl.cs",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\Controls\\MetroMapControl.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ChangchunMetroGIS\\Controls\\MetroMapControl.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T01:47:10.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\App.config",
+              "RelativeDocumentMoniker": "ChangchunMetroGIS\\App.config",
+              "ToolTip": "E:\\\u6587\u6863\\\u5927\u5B66\u5B66\u4E60\\\u6570\u636E\u5E93\u539F\u7406\\Final Test\\ChangchunMetroGIS\\ChangchunMetroGIS\\App.config",
+              "RelativeToolTip": "ChangchunMetroGIS\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-09T16:00:46.703Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

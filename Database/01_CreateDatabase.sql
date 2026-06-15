@@ -1,0 +1,7 @@
+IF DB_ID(N'ChangchunMetroGISDB') IS NULL
+BEGIN
+    CREATE DATABASE ChangchunMetroGISDB;
+END
+GO
+USE ChangchunMetroGISDB;
+GO
